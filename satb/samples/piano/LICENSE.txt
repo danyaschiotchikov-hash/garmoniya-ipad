@@ -1,0 +1,12 @@
+Salamander Grand Piano V3
+Автор записи: Alexander Holm
+Инструмент: Yamaha C5, микрофоны AKG C414 в позиции AB
+
+Лицензия: Creative Commons Attribution 3.0 (CC BY 3.0)
+https://creativecommons.org/licenses/by/3.0/
+
+Файлы в этой папке (A0.mp3 ... C8.mp3, через три полутона) взяты без изменений из набора Tone.js audio
+https://github.com/Tonejs/audio/tree/master/salamander
+Это сжатые (mp3) версии записей Александра Хольма, подготовленные авторами Tone.js; мы их не редактировали.
+
+Исходный набор: https://sfzinstruments.github.io/pianos/salamander/
